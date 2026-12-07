@@ -90,3 +90,12 @@ pdf2
 <img width="453" height="196" alt="image" src="https://github.com/user-attachments/assets/ae654aa1-01fd-47b3-a808-ce779358a807" />
 Step 3. Crack report 3
 <img width="445" height="214" alt="image" src="https://github.com/user-attachments/assets/3834b8c8-e41c-4cf0-9139-fa4f7088d8d6" />
+Access denied, so we will try a different tool using JTR 
+
+
+
+
+
+
+
+
