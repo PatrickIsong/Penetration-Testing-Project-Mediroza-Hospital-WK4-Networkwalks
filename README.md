@@ -161,7 +161,3 @@ Summary
 
 Jameel Malik in the staff table. His email is j.malik, the same name that appeared as the Author field in
 the PDF metadata. He is the IT Systems Administrator who moved the backup and left the note inside the file.
-
-Milestone 4
-
-<img width="596" height="263" alt="image" src="https://github.com/user-attachments/assets/6e0e84c7-19e5-4073-9418-fc1924d2f45b" />
